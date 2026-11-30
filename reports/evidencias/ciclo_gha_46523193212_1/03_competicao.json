@@ -1,0 +1,87 @@
+{
+  "cycle_id": "ciclo_gha_46523193212_1",
+  "data_version": "dv_3a043c533b992faa",
+  "primary_metric": "f1",
+  "direction": "maximize",
+  "winner": "modelo_B",
+  "models": [
+    {
+      "algorithm": "logistic_regression",
+      "label": "modelo_A",
+      "params": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_iter": 2000
+      },
+      "random_state": 42,
+      "features": [
+        "LIMIT_BAL",
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_6",
+        "PAY_AMT1",
+        "UTILIZACAO_MEDIA",
+        "MESES_EM_ATRASO",
+        "ATRASO_MAXIMO"
+      ],
+      "validation": {
+        "f1": 0.5246245197345442,
+        "precision": 0.47173366834170855,
+        "recall": 0.5908733280881195,
+        "accuracy": 0.7497701783416069,
+        "roc_auc": 0.7466260678565549,
+        "tn": 3327,
+        "fp": 841,
+        "fn": 520,
+        "tp": 751
+      },
+      "train_seconds": 0.041,
+      "n_train": 16239,
+      "n_validation": 5439,
+      "run_id": "e068a6ce570f451ba7584425d6ca70ed",
+      "model_uri": "models:/m-33a8d9e663be4695be17312afdb475f3"
+    },
+    {
+      "algorithm": "random_forest",
+      "label": "modelo_B",
+      "params": {
+        "n_estimators": 150,
+        "max_depth": 8,
+        "min_samples_leaf": 20,
+        "class_weight": "balanced",
+        "n_jobs": -1
+      },
+      "random_state": 42,
+      "features": [
+        "LIMIT_BAL",
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_6",
+        "PAY_AMT1",
+        "UTILIZACAO_MEDIA",
+        "MESES_EM_ATRASO",
+        "ATRASO_MAXIMO"
+      ],
+      "validation": {
+        "f1": 0.5342756183745583,
+        "precision": 0.48492623476587554,
+        "recall": 0.5948072383949646,
+        "accuracy": 0.7576760433903291,
+        "roc_auc": 0.7737640084205313,
+        "tn": 3365,
+        "fp": 803,
+        "fn": 515,
+        "tp": 756
+      },
+      "train_seconds": 0.441,
+      "n_train": 16239,
+      "n_validation": 5439,
+      "run_id": "ddcd7fba5f3c46e2895696e3c626b044",
+      "model_uri": "models:/m-cefe5a48d84046429a2551b24cd3edec"
+    }
+  ]
+}
