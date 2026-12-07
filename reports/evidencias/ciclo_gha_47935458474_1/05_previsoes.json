@@ -1,0 +1,15 @@
+{
+  "cycle_id": "ciclo_gha_47935458474_1",
+  "data_version": "dv_3a043c533b992faa",
+  "model_id": "ciclo_20261116T223751Z_a2d3d2d2__random_forest",
+  "model_cycle_id": "ciclo_20261116T223751Z_a2d3d2d2",
+  "n_previsoes": 3000,
+  "taxa_prevista_inadimplencia": 0.277,
+  "probabilidade_media": 0.42654445072249153,
+  "arquivo": "reports/previsoes/previsoes_ciclo_gha_47935458474_1.csv",
+  "sha256": "a29707b5822360c94d665c4279f2bd8b67ea8c516bd82e686a2e497424ee46db",
+  "reproducible": true,
+  "recodificados_EDUCATION": 37,
+  "recodificados_MARRIAGE": 5,
+  "linhas_sem_previsao": 0
+}
